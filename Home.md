@@ -28,8 +28,7 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 - Training Module: Manages the dataset of the user's "difficult speech" vs. "intended text."
 - Inference Pipeline: The sequence of capturing audio -> AI processing -> Audio output.
 
-
-Success Criteria
+## Success Criteria
 - [ ] User can speak a sentence that is 50% "unclear" and get 95% accurate text output.
 - [ ] The total time from "Speech Start" to "Clean Audio Output" is under 3 seconds.
 - [ ] User can successfully save and retrain their voice profile.
