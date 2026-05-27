@@ -20,7 +20,7 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 ## Technical Stack
 - Front-end: React (Web)
 - Back-end: Python (FastAPI) — Python is essential for AI libraries.
-- Database: MongoDB(to store user profiles and training metadata)
+- Database: MongoDB (to store user profiles and training metadata)
 - Other: OpenAI Whisper API (for transcription), ElevenLabs API (for high-quality TTS), PyAudio for sound processing.
 
 ## Project Structure
