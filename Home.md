@@ -18,9 +18,9 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 2. Mobile Companion App: A portable version for face-to-face grocery shopping or appointments.
 
 ## Technical Stack
-- Front-end: React (Web) or React Native (Mobile)
-- Back-end: Python (FastAPI or Flask) — Python is essential for AI libraries.
-- Database: PostgreSQL (to store user profiles and training metadata)
+- Front-end: React (Web)
+- Back-end: Python (FastAPI) — Python is essential for AI libraries.
+- Database: MongoDB(to store user profiles and training metadata)
 - Other: OpenAI Whisper API (for transcription), ElevenLabs API (for high-quality TTS), PyAudio for sound processing.
 
 ## Project Structure
