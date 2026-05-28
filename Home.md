@@ -29,7 +29,7 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 - Inference Pipeline: The sequence of capturing audio -> AI processing -> Audio output.
 
 ## Success Criteria
- -[ ] User can speak an unclear sentence and get a clean, highly accurate contextual correction matching their personalized speech profile
+- [ ] User can speak an unclear sentence and get a clean, highly accurate contextual correction matching their personalized speech profile
 - [ ] Total network loop latency, from the exact moment the user releases the Push-to-Talk button to the moment the clean audio is ready to play, remains under 3-4 seconds
 - [ ] The system successfully converts the refined text into a natural, flowing audio playback stream within the browser environment
 - [ ] User can successfully track, save and retrain their voice profile
