@@ -21,7 +21,7 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 - Front-end: React (Web)
 - Back-end: Python (FastAPI) — Python is essential for AI libraries.
 - Database: MongoDB (to store user profiles and training metadata)
-- Other: OpenAI Whisper API (for transcription), ElevenLabs API (for high-quality TTS), PyAudio for sound processing.
+- Other: Groq SDK - whisper-large-v3-turbo (for speech-to-text transcription), Groq SDK - llama-3.1-8b-instant (LLM Context Correction Prompt Mapping), ElevenLabs API (for high-quality TTS)
 
 ## Project Structure
 - Audio Engine: Handles microphone input and noise reduction.
@@ -29,6 +29,7 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 - Inference Pipeline: The sequence of capturing audio -> AI processing -> Audio output.
 
 ## Success Criteria
-- [ ] User can speak a sentence that is 50% "unclear" and get 95% accurate text output.
-- [ ] The total time from "Speech Start" to "Clean Audio Output" is under 3 seconds.
-- [ ] User can successfully save and retrain their voice profile.
+ -[ ] User can speak an unclear sentence and get a clean, highly accurate contextual correction matching their personalized speech profile
+- [ ] Total network loop latency, from the exact moment the user releases the Push-to-Talk button to the moment the clean audio is ready to play, remains under 3-4 seconds
+- [ ] The system successfully converts the refined text into a natural, flowing audio playback stream within the browser environment
+- [ ] User can successfully track, save and retrain their voice profile
