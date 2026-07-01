@@ -5,7 +5,7 @@ An AI-powered communication tool that "translates" dysarthric or difficult-to-un
 People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misunderstood by humans and ignored by standard AI voice assistants. This tool gives them their "digital voice" back.
 
 ## Core Features (MVP)
-1. Personalized Voice Training: A module where the user records specific phrases to help the app learn their unique speech patterns.
+1. Personalized Voice Training: A module where the user records specific sample sentences to help the app learn their unique speech patterns.
 2. Speech-to-Clean-Text: High-accuracy transcription based on the user’s speech profile.
 3. Text-to-Speech (TTS) Output: Converting the cleaned text into a natural-sounding voice.
 
