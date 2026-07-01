@@ -21,7 +21,7 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 - Front-end: React (Web)
 - Back-end: Python (FastAPI) — Python is essential for AI libraries.
 - Database: MongoDB (to store user profiles and training metadata)
-- Other: Groq SDK - whisper-large-v3-turbo (for speech-to-text transcription), Groq SDK - GPT OSS 20B (LLM post-processing), edge-tts library (for high-quality TTS)
+- Other: Groq SDK - whisper-large-v3-turbo (for speech-to-text transcription), Groq SDK - GPT OSS 20B (LLM post-processing for punctuation and capitalization), edge-tts library (for high-quality TTS)
 
 ## Project Structure
 - Audio Engine: Handles microphone input and noise reduction.
