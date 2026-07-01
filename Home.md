@@ -5,8 +5,8 @@ An AI-powered communication tool that "translates" dysarthric or difficult-to-un
 People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misunderstood by humans and ignored by standard AI voice assistants. This tool gives them their "digital voice" back.
 
 ## Core Features (MVP)
-1. Personalized Voice Training: A module where the user records specific phrases to help the AI learn their unique speech patterns.
-2. Speech-to-Clean-Text: High-accuracy transcription that understands the user’s specific phonetic nuances.
+1. Personalized Voice Training: A module where the user records specific phrases to help the app learn their unique speech patterns.
+2. Speech-to-Clean-Text: High-accuracy transcription based on the user’s speech profile.
 3. Text-to-Speech (TTS) Output: Converting the cleaned text into a natural-sounding voice.
 
 ## Nice-to-Have Features
@@ -21,7 +21,7 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 - Front-end: React (Web)
 - Back-end: Python (FastAPI) — Python is essential for AI libraries.
 - Database: MongoDB (to store user profiles and training metadata)
-- Other: Groq SDK - whisper-large-v3-turbo (for speech-to-text transcription), Groq SDK - llama-3.1-8b-instant (LLM Context Correction Prompt Mapping), ElevenLabs API (for high-quality TTS)
+- Other: Groq SDK - whisper-large-v3-turbo (for speech-to-text transcription), Groq SDK - GPT OSS 20B (LLM post-processing), edge-tts library (for high-quality TTS)
 
 ## Project Structure
 - Audio Engine: Handles microphone input and noise reduction.
@@ -30,6 +30,6 @@ People with speech disabilities (e.g., from Stroke, CP, or ALS) are often misund
 
 ## Success Criteria
 - [ ] User can speak an unclear sentence and get a clean, highly accurate contextual correction matching their personalized speech profile
-- [ ] Total network loop latency, from the exact moment the user releases the Push-to-Talk button to the moment the clean audio is ready to play, remains under 3-4 seconds
+- [ ] Total network loop latency, from the exact moment the user stops the Single Take button to the moment the clean audio is ready to play, remains under 3-4 seconds
 - [ ] The system successfully converts the refined text into a natural, flowing audio playback stream within the browser environment
 - [ ] User can successfully track, save and retrain their voice profile
